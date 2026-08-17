@@ -1,0 +1,31 @@
+:root{--bg:#f6f7fb;--card:#fff;--ink:#16233a;--muted:#5b6b86;--line:#e3e8f2;--accent:#2563eb;--good:#16a34a;--warn:#dc2626}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:1040px;margin:0 auto;padding:0 16px}
+header{padding-top:28px}
+h1{margin:0;font-size:26px}
+.sub{margin:6px 0 18px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+h2{margin:0 0 12px;font-size:17px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.row+.row{margin-top:12px}
+.spacer{flex:1}
+button{font:inherit;border-radius:10px;border:1px solid var(--line);background:#fff;padding:9px 14px;min-height:40px;cursor:pointer}
+button.ghost{color:var(--ink)}
+button.metric.is-on{background:var(--accent);border-color:var(--accent);color:#fff}
+.file span{display:inline-block;border:1px dashed #b9c4d8;border-radius:10px;padding:9px 14px;cursor:pointer;background:#fbfcff}
+.status{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bars{display:flex;flex-direction:column;gap:8px}
+.bar{display:grid;grid-template-columns:130px 1fr 92px;gap:10px;align-items:center;font-variant-numeric:tabular-nums}
+.bar .track{background:#eef2fa;border-radius:999px;height:14px;overflow:hidden}
+.bar .fill{height:100%;background:var(--accent);border-radius:999px}
+.bar .val{text-align:right;color:var(--muted)}
+.bar.top .fill{background:var(--good)}
+.bar.low .fill{background:var(--warn)}
+.alerts{margin:0;padding-left:18px}
+.alerts li{margin-bottom:8px}
+#narrative{white-space:pre-wrap;background:#fbfcff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:0 0 12px}
+footer{color:var(--muted);font-size:14px;padding-bottom:40px}
+code{background:#eef2fa;border-radius:6px;padding:1px 5px}
+@media (max-width:760px){ .grid{grid-template-columns:1fr} .bar{grid-template-columns:96px 1fr 78px} }

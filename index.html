@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Pulse — tableau de bord des ventes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Sales Pulse</h1>
+  <p class="sub">Le CSV reste dans votre navigateur : aucune donnée n'est envoyée à un serveur.</p>
+</header>
+
+<main>
+  <section class="card">
+    <div class="row">
+      <label class="file">
+        <input type="file" id="file" accept=".csv,text/csv" hidden>
+        <span>Charger un CSV de transactions</span>
+      </label>
+      <button id="demo" class="ghost">Charger le jeu de démonstration</button>
+      <span id="status" class="status">Aucune donnée chargée.</span>
+    </div>
+    <div class="row metrics">
+      <span>Métrique :</span>
+      <button class="metric is-on" data-metric="revenue">Revenus</button>
+      <button class="metric" data-metric="deals">Affaires conclues</button>
+      <button class="metric" data-metric="avg">Montant moyen</button>
+      <span class="spacer"></span>
+      <label>Mois : <select id="month"><option value="all">tous</option></select></label>
+    </div>
+  </section>
+
+  <section id="summary" class="card" hidden>
+    <h2>Synthèse du mois</h2>
+    <p id="narrative"></p>
+    <button id="copy" class="ghost">Copier la synthèse</button>
+  </section>
+
+  <section id="panels" class="grid" hidden>
+    <div class="card"><h2>Par région</h2><div id="by-region" class="bars"></div></div>
+    <div class="card"><h2>Par commercial</h2><div id="by-rep" class="bars"></div></div>
+    <div class="card"><h2>Par produit</h2><div id="by-product" class="bars"></div></div>
+    <div class="card">
+      <h2>Points d'attention</h2>
+      <ul id="alerts" class="alerts"></ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Colonnes attendues : <code>date, region, commercial, produit, montant, statut</code> — statut « gagnée » ou « perdue ».</p>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

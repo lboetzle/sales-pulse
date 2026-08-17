@@ -1,0 +1,112 @@
+date,region,commercial,produit,montant,statut
+2026-05-21,Île-de-France,Paul Lefèvre,Business,12750,gagnée
+2026-05-07,Île-de-France,Paul Lefèvre,Business,8250,perdue
+2026-05-11,Île-de-France,Amina Diallo,Enterprise,28250,gagnée
+2026-05-23,Île-de-France,Amina Diallo,Starter,1550,gagnée
+2026-05-21,Île-de-France,Amina Diallo,Team,5250,perdue
+2026-05-18,Île-de-France,Paul Lefèvre,Enterprise,19650,gagnée
+2026-05-09,Île-de-France,Amina Diallo,Team,4400,gagnée
+2026-05-18,Île-de-France,Paul Lefèvre,Starter,1300,gagnée
+2026-05-23,Île-de-France,Paul Lefèvre,Enterprise,29700,perdue
+2026-05-09,Île-de-France,Amina Diallo,Enterprise,20000,gagnée
+2026-05-26,Île-de-France,Amina Diallo,Team,3200,perdue
+2026-05-17,Île-de-France,Amina Diallo,Team,4700,gagnée
+2026-05-09,Île-de-France,Paul Lefèvre,Business,11000,perdue
+2026-05-23,Île-de-France,Amina Diallo,Enterprise,32050,perdue
+2026-05-05,Nouvelle-Aquitaine,Marc Ferreira,Team,3350,perdue
+2026-05-11,Nouvelle-Aquitaine,Marc Ferreira,Business,13200,gagnée
+2026-05-21,Nouvelle-Aquitaine,Marc Ferreira,Business,9800,perdue
+2026-05-15,Nouvelle-Aquitaine,Marc Ferreira,Enterprise,20450,gagnée
+2026-05-08,Nouvelle-Aquitaine,Marc Ferreira,Business,10200,gagnée
+2026-05-27,Nouvelle-Aquitaine,Marc Ferreira,Team,4500,gagnée
+2026-05-17,Nouvelle-Aquitaine,Marc Ferreira,Business,7950,gagnée
+2026-05-19,Nouvelle-Aquitaine,Marc Ferreira,Starter,950,gagnée
+2026-05-10,Nouvelle-Aquitaine,Marc Ferreira,Enterprise,27250,gagnée
+2026-05-10,Grand Est,Sofia Klein,Team,3300,gagnée
+2026-05-15,Grand Est,Tom Bianchi,Business,7750,perdue
+2026-05-26,Grand Est,Sofia Klein,Enterprise,18450,gagnée
+2026-05-15,Grand Est,Tom Bianchi,Business,10450,gagnée
+2026-05-27,Grand Est,Sofia Klein,Starter,950,gagnée
+2026-05-20,Grand Est,Tom Bianchi,Starter,1400,gagnée
+2026-05-21,Grand Est,Tom Bianchi,Team,3300,gagnée
+2026-05-06,Grand Est,Tom Bianchi,Starter,1450,gagnée
+2026-05-08,Grand Est,Sofia Klein,Starter,1050,gagnée
+2026-05-10,Occitanie,Julie Marchand,Team,3300,perdue
+2026-05-03,Occitanie,Julie Marchand,Enterprise,18150,gagnée
+2026-05-11,Occitanie,Julie Marchand,Starter,1450,perdue
+2026-05-19,Occitanie,Julie Marchand,Team,4900,gagnée
+2026-05-25,Occitanie,Julie Marchand,Team,4650,gagnée
+2026-06-16,Île-de-France,Amina Diallo,Starter,950,gagnée
+2026-06-24,Île-de-France,Paul Lefèvre,Enterprise,29850,gagnée
+2026-06-14,Île-de-France,Amina Diallo,Team,4150,perdue
+2026-06-19,Île-de-France,Paul Lefèvre,Business,12300,gagnée
+2026-06-06,Île-de-France,Amina Diallo,Enterprise,26150,gagnée
+2026-06-03,Île-de-France,Amina Diallo,Starter,1050,gagnée
+2026-06-02,Île-de-France,Amina Diallo,Business,8100,perdue
+2026-06-11,Île-de-France,Amina Diallo,Enterprise,28750,gagnée
+2026-06-19,Île-de-France,Paul Lefèvre,Team,4750,gagnée
+2026-06-11,Île-de-France,Amina Diallo,Starter,950,perdue
+2026-06-12,Île-de-France,Paul Lefèvre,Starter,1450,gagnée
+2026-06-06,Île-de-France,Amina Diallo,Team,4200,gagnée
+2026-06-05,Île-de-France,Paul Lefèvre,Enterprise,24350,gagnée
+2026-06-21,Île-de-France,Paul Lefèvre,Starter,1600,gagnée
+2026-06-03,Nouvelle-Aquitaine,Marc Ferreira,Business,11500,gagnée
+2026-06-07,Nouvelle-Aquitaine,Marc Ferreira,Business,9100,gagnée
+2026-06-13,Nouvelle-Aquitaine,Marc Ferreira,Starter,1100,gagnée
+2026-06-18,Nouvelle-Aquitaine,Marc Ferreira,Team,4300,perdue
+2026-06-24,Nouvelle-Aquitaine,Marc Ferreira,Enterprise,18700,gagnée
+2026-06-25,Nouvelle-Aquitaine,Marc Ferreira,Business,9650,perdue
+2026-06-13,Nouvelle-Aquitaine,Marc Ferreira,Enterprise,21650,gagnée
+2026-06-18,Nouvelle-Aquitaine,Marc Ferreira,Enterprise,26900,perdue
+2026-06-04,Nouvelle-Aquitaine,Marc Ferreira,Starter,1000,gagnée
+2026-06-19,Grand Est,Tom Bianchi,Team,4800,gagnée
+2026-06-17,Grand Est,Tom Bianchi,Starter,1050,gagnée
+2026-06-26,Grand Est,Tom Bianchi,Business,11600,gagnée
+2026-06-05,Grand Est,Sofia Klein,Enterprise,20600,gagnée
+2026-06-09,Grand Est,Tom Bianchi,Team,3800,perdue
+2026-06-10,Grand Est,Tom Bianchi,Enterprise,22700,gagnée
+2026-06-08,Grand Est,Sofia Klein,Team,3300,gagnée
+2026-06-09,Grand Est,Tom Bianchi,Enterprise,31000,perdue
+2026-06-08,Grand Est,Sofia Klein,Starter,1500,perdue
+2026-06-18,Occitanie,Julie Marchand,Team,4150,gagnée
+2026-06-19,Occitanie,Julie Marchand,Business,12950,perdue
+2026-06-23,Occitanie,Julie Marchand,Enterprise,26300,perdue
+2026-06-04,Occitanie,Julie Marchand,Starter,1500,gagnée
+2026-06-10,Occitanie,Julie Marchand,Team,4800,gagnée
+2026-07-23,Île-de-France,Amina Diallo,Team,3450,gagnée
+2026-07-21,Île-de-France,Amina Diallo,Business,9250,perdue
+2026-07-18,Île-de-France,Amina Diallo,Business,11750,gagnée
+2026-07-06,Île-de-France,Paul Lefèvre,Enterprise,25100,gagnée
+2026-07-03,Île-de-France,Amina Diallo,Team,3950,gagnée
+2026-07-22,Île-de-France,Paul Lefèvre,Team,5300,gagnée
+2026-07-22,Île-de-France,Paul Lefèvre,Starter,1150,gagnée
+2026-07-12,Île-de-France,Amina Diallo,Enterprise,24750,gagnée
+2026-07-19,Île-de-France,Amina Diallo,Business,11550,gagnée
+2026-07-16,Île-de-France,Paul Lefèvre,Enterprise,19700,gagnée
+2026-07-26,Île-de-France,Paul Lefèvre,Team,3350,gagnée
+2026-07-10,Île-de-France,Paul Lefèvre,Business,7900,gagnée
+2026-07-10,Île-de-France,Paul Lefèvre,Enterprise,31850,gagnée
+2026-07-20,Île-de-France,Amina Diallo,Team,3400,gagnée
+2026-07-22,Nouvelle-Aquitaine,Marc Ferreira,Team,3300,gagnée
+2026-07-13,Nouvelle-Aquitaine,Marc Ferreira,Enterprise,30300,gagnée
+2026-07-09,Nouvelle-Aquitaine,Marc Ferreira,Starter,1000,gagnée
+2026-07-20,Nouvelle-Aquitaine,Marc Ferreira,Team,5500,gagnée
+2026-07-11,Nouvelle-Aquitaine,Marc Ferreira,Team,4450,gagnée
+2026-07-13,Nouvelle-Aquitaine,Marc Ferreira,Team,3350,gagnée
+2026-07-08,Nouvelle-Aquitaine,Marc Ferreira,Starter,1150,gagnée
+2026-07-07,Nouvelle-Aquitaine,Marc Ferreira,Starter,1500,perdue
+2026-07-21,Nouvelle-Aquitaine,Marc Ferreira,Team,5250,gagnée
+2026-07-21,Grand Est,Tom Bianchi,Team,5450,gagnée
+2026-07-21,Grand Est,Tom Bianchi,Business,10450,gagnée
+2026-07-09,Grand Est,Tom Bianchi,Enterprise,21950,perdue
+2026-07-16,Grand Est,Sofia Klein,Enterprise,31350,perdue
+2026-07-24,Grand Est,Sofia Klein,Team,3650,gagnée
+2026-07-03,Grand Est,Tom Bianchi,Business,7600,perdue
+2026-07-24,Grand Est,Tom Bianchi,Enterprise,23500,gagnée
+2026-07-24,Grand Est,Tom Bianchi,Team,5400,perdue
+2026-07-14,Grand Est,Tom Bianchi,Enterprise,29800,gagnée
+2026-07-26,Occitanie,Julie Marchand,Business,11200,gagnée
+2026-07-06,Occitanie,Julie Marchand,Enterprise,31050,gagnée
+2026-07-27,Occitanie,Julie Marchand,Team,5600,gagnée
+2026-07-18,Occitanie,Julie Marchand,Team,5550,perdue
+2026-07-27,Occitanie,Julie Marchand,Starter,1500,perdue
